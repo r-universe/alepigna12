@@ -1,5 +1,7 @@
 [submodule ".registry"]
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
 	branch = HEAD
+[submodule "promis2eq5d"]
+	path = promis2eq5d
+	url = https://github.com/alepigna12/promis2eq5d
